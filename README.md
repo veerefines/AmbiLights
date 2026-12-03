@@ -34,6 +34,6 @@ AmbiLights is a do-it-yourself ambient lighting project for PCs. An LED strip si
 
 ## 🚧 Project status
 
-This repository is the home for the AmbiLights build. The wiring guide, parts list and sync code will be added here as the project grows.
+This repository is the home for the AmbiLights build. The code and build notes aren't published here yet.
 
 Want to follow along or build your own? ⭐ Star the repo to get updates, or open an issue with your questions and ideas.
